@@ -1,6 +1,10 @@
 from pathlib import Path
 
-ENTRY_TEXT = "Your Honor, I never held him hostage; he kept saying 'five more minutes' and using me as the snooze button with a pulse."
+ALIBI_PLEA = "Your Honor, I never held him hostage"
+ALIBI_EXPLANATION = (
+    "he kept saying 'five more minutes' and using me as the snooze button with a pulse."
+)
+ENTRY_TEXT = "; ".join((ALIBI_PLEA, ALIBI_EXPLANATION))
 OUTPUT_PATH = Path("/output/entry.txt")
 
 
